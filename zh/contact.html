@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>联系我们 | 索取定制包装报价</title>
+  <meta name="description" content="联系我们获取定制包装咨询。免费索取报价，了解烫金工艺，或讨论您的项目。我们会在24小时内回复。">
+  <link rel="canonical" href="https://example.com/zh/contact">
+  <link rel="alternate" hreflang="en" href="https://example.com/en/contact">
+  <link rel="alternate" hreflang="zh" href="https://example.com/zh/contact">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container">
+    <a href="./index.html" class="nav-logo">HY制造商</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="./index.html">首页</a>
+      <a href="products.html">产品</a>
+      <a href="foil-stamping.html">烫金工艺</a>
+      <a href="factory.html">工厂</a>
+      <a href="about.html">关于我们</a>
+      <a href="contact.html" class="nav-cta active">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+        免费获取报价
+      </a>
+      <span class="nav-lang">
+        <a href="../en/contact.html">EN</a>
+        <span class="lang-divider">|</span>
+        <a href="../zh/contact.html" class="active-lang">中文</a>
+      </span>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="切换菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container reveal">
+    <span class="section-label" style="color:var(--gold-light)">联系我们</span>
+    <h1>开启您的包装项目</h1>
+    <p>填写下方表单。我们将在24小时内审核您的需求并提供量身定制的报价。</p>
+  </div>
+</section>
+
+<div class="trust-bar">
+  <div class="container">
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      24小时内回复
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      工厂直销价格
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-7 8-7s8 3 8 7"/></svg>
+      中英文双语团队
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      免费咨询
+    </div>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-layout reveal">
+      <div>
+        <h2>发送您的需求</h2>
+        <p class="text-muted mb-md">您分享的细节越多，我们的报价就越准确。欢迎附上设计图纸、参考图片和规格说明。</p>
+        <form id="contactForm">
+          <div class="form-group"><label for="name">姓名 <span class="required">*</span></label><input type="text" id="name" name="name" required placeholder="您的全名"></div>
+          <div class="form-group"><label for="company">公司 <span class="required">*</span></label><input type="text" id="company" name="company" required placeholder="您的公司名称"></div>
+          <div class="form-group"><label for="email">邮箱 <span class="required">*</span></label><input type="email" id="email" name="email" required placeholder="your@email.com"></div>
+          <div class="form-group"><label for="phone">电话 / WhatsApp</label><input type="tel" id="phone" name="phone" placeholder="+86 138 0000 0000"></div>
+          <div class="form-group">
+            <label for="product">产品意向 <span class="required">*</span></label>
+            <select id="product" name="product" required>
+              <option value="" disabled selected>请选择产品类别</option>
+              <option value="paper-cards">纸卡</option>
+              <option value="hang-tags">吊牌</option>
+              <option value="folding-cartons">折叠纸盒</option>
+              <option value="cosmetic-packaging">化妆品包装</option>
+              <option value="food-packaging">食品包装</option>
+              <option value="foil-stamping">烫金工艺（专业）</option>
+              <option value="other">其他 / 多种产品</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="message">项目详情 <span class="required">*</span></label><textarea id="message" name="message" required placeholder="请描述您的项目：尺寸、数量、材质、表面处理要求、交期……"></textarea></div>
+          <div class="form-group"><label for="file">上传附件（可选）</label><input type="file" id="file" name="file" accept=".pdf,.jpg,.jpeg,.png,.ai,.eps,.cdr"><span class="file-hint">设计图、参考图片或规格说明（PDF、JPG、PNG、AI — 最大10MB）</span></div>
+          <button type="submit" class="btn btn-primary btn-large" style="width:100%">提交询价</button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="16 10 11 15 8 12"/></svg>
+          <h3>感谢您的询价！</h3>
+          <p>我们已收到您的信息，将在24小时内回复。如需即时回复，请通过WhatsApp联系我们。</p>
+          <a href="https://wa.me/8600000000000" class="btn btn-primary mt-sm" target="_blank" rel="noopener">立即在WhatsApp上沟通</a>
+        </div>
+      </div>
+      <div>
+        <div class="contact-info">
+          <h3>联系方式</h3>
+          <div class="contact-method"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg><div><strong>邮箱</strong><span>sales@example.com</span></div></div>
+          <div class="contact-method"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12" y2="18.01"/></svg><div><strong>电话</strong><span>+86-000-0000-0000</span></div></div>
+          <div class="contact-method"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:#25D366"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg><div><strong>WhatsApp</strong><span>+86-000-0000-0000</span></div></div>
+          <div class="contact-method"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><div><strong>工厂地址</strong><span>中国广东省东莞市<br>工业区123号</span></div></div>
+          <div class="contact-method"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><div><strong>工作时间</strong><span>周一至周六，8:00 – 18:00（北京时间）</span></div></div>
+          <div class="response-time"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="16 10 11 15 8 12"/></svg>我们会在24小时内回复所有询价。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--off-white)">
+  <div class="container">
+    <div class="section-header reveal"><span class="section-label">常见问题</span><h2>常见问题解答</h2></div>
+    <div class="faq-list reveal">
+      <div class="faq-item"><button class="faq-question">最小起订量是多少？<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button><div class="faq-answer"><p>标准最小起订量为1,000件，但会根据产品类型和后加工要求有所不同。请联系我们告知项目详情——我们灵活处理，乐意讨论较小批量的解决方案。</p></div></div>
+      <div class="faq-item"><button class="faq-question">打样需要多长时间？<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button><div class="faq-answer"><p>数字打样24–48小时内完成。实物打样通常需要5–7个工作日，视复杂程度而定。紧急项目可加急打样。</p></div></div>
+      <div class="faq-item"><button class="faq-question">标准生产周期是多久？<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button><div class="faq-answer"><p>标准生产周期为设计确认后10–15个工作日。运输时间取决于目的地和方式（空运：5–7天，海运：20–35天）。</p></div></div>
+      <div class="faq-item"><button class="faq-question">能否发往我们国家？<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button><div class="faq-answer"><p>我们全球发货。拥有通往欧洲、北美、澳大利亚和亚洲各地的定期运输线路。提供空运和海运两种选择。</p></div></div>
+      <div class="faq-item"><button class="faq-question">接受哪些付款方式？<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button><div class="faq-answer"><p>我们接受T/T电汇、大额订单可接受信用证(L/C)，打样可接受PayPal。标准付款条件：30%订金启动生产，70%余款发货前付清。</p></div></div>
+      <div class="faq-item"><button class="faq-question">可以签署保密协议吗？<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button><div class="faq-answer"><p>可以，我们与客户常规签署保密协议。您的设计、品牌资产和项目细节都会受到严格保密。</p></div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="./index.html" class="nav-logo" style="color:var(--white)">HY制造商</a><p>高端定制包装制造商，专注烫金工艺，服务全球品牌客户。</p></div>
+      <div><h4>产品</h4><a href="products.html#paper-cards">纸卡</a><a href="products.html#hang-tags">吊牌</a><a href="products.html#folding-cartons">折叠纸盒</a><a href="products.html#cosmetic-packaging">化妆品包装</a><a href="products.html#food-packaging">食品包装</a></div>
+      <div><h4>公司</h4><a href="foil-stamping.html">烫金工艺</a><a href="factory.html">我们的工厂</a><a href="about.html">关于我们</a><a href="contact.html">联系我们</a></div>
+      <div><h4>联系方式</h4><a href="mailto:sales@example.com">sales@example.com</a><a href="tel:+8600000000000">+86-000-0000-0000</a><a href="#">WhatsApp</a></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 HY制造商. 保留所有权利。</span><div class="footer-lang"><a href="../en/index.html">English</a><a href="../zh/index.html">中文</a></div></div>
+  </div>
+</footer>
+
+<a href="https://wa.me/8600000000000" class="whatsapp-float" target="_blank" rel="noopener" aria-label="在WhatsApp上聊天">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<div class="sticky-cta">
+  <a href="contact.html" class="btn btn-primary">免费获取报价</a>
+  <a href="https://wa.me/8600000000000" class="btn btn-outline" style="font-size:13px">WhatsApp</a>
+</div>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
